@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family: 'Segoe UI', Roboto, sans-serif;
+            background-color: #f1f3f6; /* Flipkart light grey background */
+            display:flex;
+            justify-content: center;
+            align-items:center;
+            min-height: 100vh;
+            margin: 0;
+        }
+        center{
+            background-color: #ffffff;
+            width: 100%;
+            max-width: 400px;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+        h1{
+            color: #2874f0;
+            font-size: 24px;
+            margin-bottom: 25px;
+        }
+        form {
+            text-align: left; /* Align labels to the left for better readability */
+        }
+        label {
+            font-weight: 500;
+            font-size: 14px;
+            color: #212121;
+        }
+        input{
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #dbdbdb;
+            border-radius: 4px;
+            box-sizing: border-box; /* Ensures padding doesn't break width */
+            outline: none;
+            transition: border-color 0.3s;
+        }
+        input:focus {
+             border-color: #2874f0;
+        }
+        p {
+            margin: 0; 
+            font-size: 12px;
+            height: 14px; 
+        }
+        input[type="submit"] {
+            width: 100%;
+            background-color: #fb641b; /* Flipkart Orange */
+            color: white;
+            border: none;
+            padding: 12px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            transition: background 0.3s;
+        }
+        input[type="submit"]:hover {
+            background-color: #f35607;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+<center>
+
+        <h1>Form validation using Regex</h1>
+        <form action="../flipKart.html" onsubmit="return isvalid()">
+            <label for="">username:</label><br>
+            <input type="text" id="username"><br>
+            <p id="erroru"></p>
+
+            <label for="">password:</label><br>
+            <input type="password" id="password"><br>
+            <p id="errorp"></p>
+
+            <label>Email:</label><br>
+            <input type="text" id="email" placeholder="e.g., example@gmail.com">
+            <p id="errore"></p>
+
+            <label>Mobile Number:</label><br>
+            <input type="number" id="mobile" placeholder="10 digit number">
+            <p id="errorm"></p>
+
+            <label>Aadhar Number:</label><br>
+            <input type="text" id="aadhar" placeholder="0000 0000 0000">
+            <p id="errora"></p>
+
+            <label>PAN Card:</label><br>
+            <input type="text" id="pan" placeholder="ABCDE1234F">
+            <p id="errorpan"></p>
+
+
+            <input type="submit">
+
+        </form>
+</center>
+    <script src="./app.js"></script>
+</body>
+</html>
